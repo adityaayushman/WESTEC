@@ -1,4 +1,4 @@
-# Confirm before launch
+# Launch checklist
 
 The site was written without access to wastecgroup.in (it returned 403), so these are assumptions from the brief.
 

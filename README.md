@@ -9,7 +9,7 @@ supabase/schema.sql        multi-tenant database, row-level security, alert engi
 supabase/functions/        assistant (Claude), billing (Razorpay)
 supabase/test/             schema tests (24 checks, run in an in-process Postgres)
 tools/simulate-device.mjs  fake gateway for testing and demos
-CONTENT-TODO.md            facts to confirm before launch
+docs/LAUNCH-CHECKLIST.md   facts to confirm before launch
 ```
 
 ## What exists
